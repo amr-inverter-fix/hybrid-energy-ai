@@ -1,86 +1,86 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "days_per_season": 10,
  "results": {
   "winter": {
-   "seed": 7399620,
+   "seed": 7399632,
    "naive_fixed_schedule": {
-    "black_h": 74.16666666666666,
-    "crit_un_Wh": 3379.6570942931094,
+    "black_h": 72.5,
+    "crit_un_Wh": 3202.293246499603,
     "shed_Wh_day": 0.0,
-    "flex_Wh_day": 337.49999999999966,
-    "low_h": 126.33333333333333,
-    "total_reward": -4490.907094293104
+    "flex_Wh_day": 354.16666666666623,
+    "low_h": 122.0,
+    "total_reward": -4275.209913166264
    },
    "hand_written_rule": {
-    "black_h": 28.0,
-    "crit_un_Wh": 1158.6516509659612,
-    "shed_Wh_day": 442.3825050121585,
-    "flex_Wh_day": 200.00000000000009,
-    "low_h": 79.5,
-    "total_reward": -1979.8429034720432
+    "black_h": 21.666666666666664,
+    "crit_un_Wh": 734.0359825425344,
+    "shed_Wh_day": 408.02198342965704,
+    "flex_Wh_day": 183.33333333333343,
+    "low_h": 67.83333333333333,
+    "total_reward": -1376.380307590698
    },
    "DQN_neural_policy": {
-    "black_h": 9.166666666666666,
-    "crit_un_Wh": 357.55059278189606,
-    "shed_Wh_day": 607.8338716804138,
-    "flex_Wh_day": 233.33333333333334,
-    "low_h": 32.666666666666664,
-    "total_reward": -802.8008619554357
+    "black_h": 0.0,
+    "crit_un_Wh": 0.0,
+    "shed_Wh_day": 510.44221077083455,
+    "flex_Wh_day": 175.00000000000006,
+    "low_h": 14.333333333333332,
+    "total_reward": -221.721105385417
    }
   },
   "avg": {
-   "seed": 7399621,
+   "seed": 7399633,
    "naive_fixed_schedule": {
-    "black_h": 27.5,
-    "crit_un_Wh": 813.4249735317164,
+    "black_h": 34.83333333333333,
+    "crit_un_Wh": 1034.0896400788965,
     "shed_Wh_day": 0.0,
-    "flex_Wh_day": 454.16666666666634,
-    "low_h": 53.83333333333333,
-    "total_reward": -1076.3416401983834
+    "flex_Wh_day": 495.8333333333333,
+    "low_h": 68.16666666666666,
+    "total_reward": -1412.1729734122332
    },
    "hand_written_rule": {
-    "black_h": 2.5,
-    "crit_un_Wh": 56.80738502863356,
-    "shed_Wh_day": 94.80089685885983,
-    "flex_Wh_day": 408.3333333333327,
-    "low_h": 12.333333333333332,
-    "total_reward": -2.0411667913967895
+    "black_h": 0.0,
+    "crit_un_Wh": 0.0,
+    "shed_Wh_day": 79.62192419677305,
+    "flex_Wh_day": 412.4999999999994,
+    "low_h": 7.5,
+    "total_reward": 166.43903790161337
    },
    "DQN_neural_policy": {
-    "black_h": 5.0,
-    "crit_un_Wh": 115.30314214503225,
-    "shed_Wh_day": 179.0445011503717,
-    "flex_Wh_day": 479.1666666666665,
-    "low_h": 16.5,
-    "total_reward": -91.2420593868847
+    "black_h": 0.0,
+    "crit_un_Wh": 0.0,
+    "shed_Wh_day": 124.8901746934325,
+    "flex_Wh_day": 454.16666666666634,
+    "low_h": 0.0,
+    "total_reward": 164.63824598661697
    }
   },
   "summer": {
-   "seed": 7399622,
+   "seed": 7399634,
    "naive_fixed_schedule": {
-    "black_h": 15.666666666666666,
-    "crit_un_Wh": 395.1252059470675,
+    "black_h": 20.333333333333332,
+    "crit_un_Wh": 700.2195658418199,
     "shed_Wh_day": 0.0,
-    "flex_Wh_day": 500.0,
-    "low_h": 38.0,
-    "total_reward": -483.12520594706746
+    "flex_Wh_day": 491.66666666666663,
+    "low_h": 29.5,
+    "total_reward": -780.3862325084843
    },
    "hand_written_rule": {
     "black_h": 0.0,
     "crit_un_Wh": 0.0,
-    "shed_Wh_day": 18.107020732694256,
-    "flex_Wh_day": 479.1666666666665,
-    "low_h": 0.0,
-    "total_reward": 230.5298229669866
+    "shed_Wh_day": 71.28684944579159,
+    "flex_Wh_day": 445.8333333333329,
+    "low_h": 10.166666666666666,
+    "total_reward": 161.2732419437708
    },
    "DQN_neural_policy": {
     "black_h": 0.0,
     "crit_un_Wh": 0.0,
-    "shed_Wh_day": 54.454711412397465,
-    "flex_Wh_day": 500.0,
-    "low_h": 3.0,
-    "total_reward": 222.77264429380168
+    "shed_Wh_day": 101.78733048044201,
+    "flex_Wh_day": 458.33333333333303,
+    "low_h": 0.0,
+    "total_reward": 178.2730014264457
    }
   }
  }
